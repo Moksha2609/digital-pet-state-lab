@@ -93,8 +93,8 @@ class _PetScreenState extends State<PetScreen> {
     PetMood.unhappy => Colors.red,
   };
   String get message {
-    if (pet.outcome == PetOutcome.won) return 'Best day ever!';
-    if (pet.outcome == PetOutcome.lost) return 'I need a fresh start.';
+    if (pet.outcome == PetOutcome.won) return 'You win! Best day ever!';
+    if (pet.outcome == PetOutcome.lost) return 'Game over. I need a fresh start.';
     if (pet.paused) return 'Taking a break.';
     if (pet.hunger > 80) return 'I could use a meal!';
     if (pet.energy < 20) return 'Time for a nap.';
@@ -162,3 +162,4 @@ class _PetScreenState extends State<PetScreen> {
     );
   }
 }
+

@@ -50,3 +50,20 @@ Flutter analyze passed with no issues. Flutter test passed all six tests on Dece
 
 
 Repository: https://github.com/Moksha2609/digital-pet-state-lab
+
+## Boundary evidence
+
+| Scenario | Verified result | Evidence |
+| --- | --- | --- |
+| Feed at hunger 5 and 95 | Hunger becomes 0 and 85, with the low-hunger penalty applied at 0 | Model test |
+| Play at energy 5 and 10 | At 5 the action is ignored, at 10 energy reaches 0 | Model test |
+| Happiness 29, 30, 70, 71 | Unhappy, neutral, neutral, happy | Model test |
+| Drop to 80 at 2:59 | Streak clears and no win occurs | Model test |
+| New streak reaches 3:00 | Win occurs and later ticks leave meters unchanged | Model test |
+| Hunger 95 to 100, then overflow | First tick preserves happiness, second subtracts 20 | Model test |
+| Hunger 100 and happiness 10 | Loss freezes care until restart | Model test |
+| Reset and pause | Reset restores meters and outcome, pause freezes ticks and clears the streak | Model test |
+| Screen disposal | Widget test unmounts the screen and releases its timers | Widget test |
+| Feed on Android | Happiness 50 to 60, hunger 50 to 40 | [Emulator screenshot](screenshots/pet-feed.png) |
+
+Reduced-motion behavior is implemented using the device accessibility setting. A separate on-device reduced-motion demonstration remains unrecorded.
