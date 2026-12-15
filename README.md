@@ -34,7 +34,7 @@ The release output is build/app/outputs/flutter-apk/app-release.apk. The generat
 
 ## Test evidence
 
-Automated model tests cover feed and energy bounds, mood thresholds 29/30/70/71, the 179-second cancellation and fresh three-minute win, overflow, loss, reset and pause. The widget test checks the feed interaction. Run the commands above to reproduce. Device smoke testing and screenshots remain to be recorded after installing the release.
+Automated model tests cover feed and energy bounds, mood thresholds 29/30/70/71, the 179-second cancellation and fresh three-minute win, overflow, loss, reset and pause. The widget test checks the feed interaction. Run the commands above to reproduce. The release APK installed and launched on emulator-5554. Tapping Feed changed hunger from 50 to 40 and happiness from 50 to 60. See [the emulator screenshot](screenshots/pet-feed.png).
 
 ## Asset
 
@@ -47,3 +47,6 @@ One developer implemented the rules, interface and tests. No cross-team reviews 
 ## Verification results
 
 Flutter analyze passed with no issues. Flutter test passed all six tests on December 15, 2026.
+
+
+Repository: https://github.com/Moksha2609/digital-pet-state-lab
